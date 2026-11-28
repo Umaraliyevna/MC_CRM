@@ -19,8 +19,8 @@ export function Topbar({ onMenu }: { onMenu: () => void }) {
 						⌘ K
 					</kbd>
 				</div>
-				<span className='truncate text-sm font-semibold text-slate-700 md:hidden dark:text-slate-200'>
-					Nexus CRM
+				<span className='truncate text-sm font-bold text-slate-700 md:hidden dark:text-slate-200'>
+					MC Consult CRM
 				</span>
 			</div>
 			<div className='flex items-center gap-2 sm:gap-3'>

@@ -29,7 +29,7 @@ export default async function DirectionPage({
 		<>
 			<PageHeader
 				eyebrow="Yo'nalishlar / Bo'lim"
-				title={`${meta.icon} ${dir}`}
+				title={`${dir}`}
 				description={meta.description}
 			/>
 			<div className='grid gap-4 sm:grid-cols-2 xl:grid-cols-4'>
